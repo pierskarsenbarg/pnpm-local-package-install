@@ -1,0 +1,17 @@
+name: pnpm-local-package-install
+description: A minimal TypeScript Pulumi program
+runtime:
+  name: nodejs
+  options:
+    packagemanager: pnpm
+    typescript: false
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: typescript
+packages:
+  local:
+    source: terraform-provider
+    version: 0.12.0
+    parameters:
+      - hashicorp/local

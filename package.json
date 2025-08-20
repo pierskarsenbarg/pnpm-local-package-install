@@ -1,0 +1,22 @@
+{
+    "name": "pnpm-local-package-install",
+    "main": "bin/index.js",
+    "type": "module",
+    "devDependencies": {
+        "@types/node": "^18",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "@pulumi/aws": "^7.4.0",
+        "@pulumi/local": "file:sdks/local",
+        "@pulumi/pulumi": "^3.113.0"
+    },
+    "scripts": {
+        "build": "tsc",
+        "clean": "rm -rf bin node_modules sdks"
+    },
+    "trustedDependencies": [
+        "@pulumi/local",
+        "protobufjs"
+    ]
+}
