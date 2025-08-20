@@ -18,6 +18,5 @@
     "trustedDependencies": [
         "@pulumi/local",
         "protobufjs"
-    ],
-    "packageManager": "pnpm@10.4.0"
+    ]
 }
